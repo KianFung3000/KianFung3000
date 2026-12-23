@@ -1,15 +1,15 @@
 <svg width="900" height="168" viewBox="0 0 900 168" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Augustine (@KianFung3000) — Minimalist Profile Header">
   <defs>
-    <!-- Ultra-subtle matte obsidian surface gradient -->
+    <!-- Subtle matte obsidian surface gradient -->
     <linearGradient id="surface" x1="0" y1="0" x2="900" y2="168" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
       <stop offset="65%" stop-color="#111620"/>
       <stop offset="100%" stop-color="#0F141C"/>
     </linearGradient>
 
-    <!-- Restrained soft ice ambient whisper on right -->
+    <!-- Restrained soft ice-cyan ambient glow on right -->
     <radialGradient id="iceWhisper" cx="0.88" cy="0.50" r="0.36">
-      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.09"/>
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#67E8F9" stop-opacity="0"/>
     </radialGradient>
 
@@ -30,12 +30,13 @@
     <rect width="900" height="168" fill="url(#surface)"/>
     <rect width="900" height="168" fill="url(#iceWhisper)"/>
 
-    <!-- Crisp subtle top hairline accent (left-aligned minimal bar) -->
+    <!-- Crisp top hairline accent -->
     <rect x="48" y="34" width="28" height="2.5" rx="1.25" fill="#67E8F9"/>
 
-    <!-- Minimal Name + Understated Handle -->
-    <text x="48" y="88" fill="#F8FAFC" font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Augustine</text>
-    <text x="242" y="85" fill="#6E7681" font-family="Consolas, 'JetBrains Mono', 'SF Mono', monospace" font-size="16" font-weight="500">/ KianFung3000</text>
+    <!-- Name + Handle in a single text element for cross-OS font alignment -->
+    <text x="48" y="88" font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif">
+      <tspan fill="#F8FAFC" font-size="40" font-weight="700" letter-spacing="-0.8">Augustine</tspan><tspan dx="14" dy="-3" fill="#6E7681" font-family="Consolas, 'JetBrains Mono', 'SF Mono', monospace" font-size="16" font-weight="500">/ KianFung3000</tspan>
+    </text>
 
     <!-- Clean Single-Line Tagline -->
     <circle cx="53" cy="121" r="3.5" fill="#67E8F9" class="pulse"/>
@@ -43,24 +44,24 @@
       C# / Unity Gameplay Mods  &#183;  Android &amp; Kotlin  &#183;  Python
     </text>
 
-    <!-- Minimalist Monochrome Pixel Micro-Grid Motif on Right (echoes pixel cat subtly!) -->
-    <g transform="translate(744, 44)" shape-rendering="crispEdges">
-      <rect x="0"  y="20" width="14" height="14" rx="2" fill="#1C2331"/>
-      <rect x="20" y="0"  width="14" height="14" rx="2" fill="#1C2331"/>
-      <rect x="20" y="20" width="14" height="14" rx="2" fill="#2D3748"/>
-      <rect x="20" y="40" width="14" height="14" rx="2" fill="#1C2331"/>
-      <rect x="40" y="20" width="14" height="14" rx="2" fill="#475569"/>
-      <rect x="40" y="40" width="14" height="14" rx="2" fill="#2D3748"/>
-      <rect x="40" y="60" width="14" height="14" rx="2" fill="#1C2331"/>
-      <rect x="60" y="0"  width="14" height="14" rx="2" fill="#2D3748"/>
-      <rect x="60" y="20" width="14" height="14" rx="2" fill="#67E8F9"/>
-      <rect x="60" y="40" width="14" height="14" rx="2" fill="#E2E8F0"/>
-      <rect x="80" y="20" width="14" height="14" rx="2" fill="#2D3748"/>
-      <rect x="80" y="40" width="14" height="14" rx="2" fill="#1C2331"/>
-      <rect x="80" y="60" width="14" height="14" rx="2" fill="#475569"/>
+    <!-- Minimalist Monochrome Pixel Micro-Grid Motif -->
+    <g transform="translate(744, 44)">
+      <rect x="0"  y="20" width="14" height="14" rx="2.5" fill="#1C2331"/>
+      <rect x="20" y="0"  width="14" height="14" rx="2.5" fill="#1C2331"/>
+      <rect x="20" y="20" width="14" height="14" rx="2.5" fill="#2D3748"/>
+      <rect x="20" y="40" width="14" height="14" rx="2.5" fill="#1C2331"/>
+      <rect x="40" y="20" width="14" height="14" rx="2.5" fill="#475569"/>
+      <rect x="40" y="40" width="14" height="14" rx="2.5" fill="#2D3748"/>
+      <rect x="40" y="60" width="14" height="14" rx="2.5" fill="#1C2331"/>
+      <rect x="60" y="0"  width="14" height="14" rx="2.5" fill="#2D3748"/>
+      <rect x="60" y="20" width="14" height="14" rx="2.5" fill="#67E8F9"/>
+      <rect x="60" y="40" width="14" height="14" rx="2.5" fill="#E2E8F0"/>
+      <rect x="80" y="20" width="14" height="14" rx="2.5" fill="#2D3748"/>
+      <rect x="80" y="40" width="14" height="14" rx="2.5" fill="#1C2331"/>
+      <rect x="80" y="60" width="14" height="14" rx="2.5" fill="#475569"/>
     </g>
   </g>
 
-  <!-- Crisp Ultra-Clean 1px Hairline Border -->
+  <!-- Crisp 1px Hairline Border -->
   <rect x="0.75" y="0.75" width="898.5" height="166.5" rx="14" stroke="#21262D" stroke-width="1.5" fill="none"/>
 </svg>

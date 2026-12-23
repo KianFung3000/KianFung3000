@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Augustine (@KianFung3000)" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img src="./assets/banner.svg" alt="Augustine (@KianFung3000)" width="100%" />
+  </picture>
 </div>
 
 <br />
@@ -15,10 +19,33 @@
 
 <br />
 
+### Featured Projects
+
+Host-only **R.E.P.O.** co-op mods built in C# / Unity — designed to work seamlessly with vanilla teammates.
+
+| Mod | Summary |
+| :--- | :--- |
+| **[REPO-WeaponGrind](https://github.com/KianFung3000/REPO-WeaponGrind)** | Weapon XP & leveling with 20 roguelike evolutions, Lv.10 Ascended dual evolutions, Co-op Synergy & F7 HUD |
+| **[REPO-RoundChaos](https://github.com/KianFung3000/REPO-RoundChaos)** | Triple-slot Chaos Events (12), World Modifiers (8) & Final Extraction Panic (5) with Taxman TV announcer & F8 HUD |
+| **[REPO-SquadBoard](https://github.com/KianFung3000/REPO-SquadBoard)** | Squad scoreboard, KDA & revive tracker, co-op shame badges, rivalry streaks & HTML Yearly Recap |
+| **[REPO-PrankLoot](https://github.com/KianFung3000/REPO-PrankLoot)** | Secretly arms 1–2 break-protected prank valuables every level (Ambush Bonk, Lead Brick, Beyblade Spin & more) |
+| **[REPO-ShrinkCart](https://github.com/KianFung3000/REPO-ShrinkCart)** | Null-safe cart item shrinker that smoothly scales valuables & gear inside carts with zero NRE lag |
+| **[REPO-SoloSecondWind](https://github.com/KianFung3000/REPO-SoloSecondWind)** | Standalone solo auto-revive countdown with invincibility; automatically disables when friends join |
+
+<br />
+
 <div align="center">
-  <img height="162" src="https://github-readme-stats.vercel.app/api?username=KianFung3000&show_icons=true&count_private=true&hide_rank=true&bg_color=0d1117&border_color=21262d&border_radius=12&title_color=f0f6fc&icon_color=67e8f9&text_color=8b949e" alt="GitHub Stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KianFung3000&show_icons=true&count_private=true&hide_rank=true&bg_color=0d1117&border_color=21262d&border_radius=12&title_color=f0f6fc&icon_color=67e8f9&text_color=8b949e" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=KianFung3000&show_icons=true&count_private=true&hide_rank=true&bg_color=ffffff&border_color=d0d7de&border_radius=12&title_color=0f172a&icon_color=0891b2&text_color=475569" />
+    <img height="162" src="https://github-readme-stats.vercel.app/api?username=KianFung3000&show_icons=true&count_private=true&hide_rank=true&bg_color=0d1117&border_color=21262d&border_radius=12&title_color=f0f6fc&icon_color=67e8f9&text_color=8b949e" alt="GitHub Stats" />
+  </picture>
   &nbsp;
-  <img height="162" src="https://streak-stats.demolab.com/?user=KianFung3000&background=0d1117&border=21262d&stroke=21262d&border_radius=12&ring=67e8f9&fire=67e8f9&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=67e8f9&sideLabels=8b949e&dates=6e7681" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=KianFung3000&background=0d1117&border=21262d&stroke=21262d&border_radius=12&ring=67e8f9&fire=67e8f9&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=67e8f9&sideLabels=8b949e&dates=6e7681" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=KianFung3000&background=ffffff&border=d0d7de&stroke=d0d7de&border_radius=12&ring=0891b2&fire=0891b2&currStreakNum=0f172a&sideNums=0f172a&currStreakLabel=0891b2&sideLabels=475569&dates=64748b" />
+    <img height="162" src="https://streak-stats.demolab.com/?user=KianFung3000&background=0d1117&border=21262d&stroke=21262d&border_radius=12&ring=67e8f9&fire=67e8f9&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=67e8f9&sideLabels=8b949e&dates=6e7681" alt="GitHub Streak" />
+  </picture>
 </div>
 
 <br />
