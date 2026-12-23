@@ -1,152 +1,66 @@
-<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Augustine (KianFung3000) — Dark Cyber Neon Profile Banner">
+<svg width="900" height="168" viewBox="0 0 900 168" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Augustine (@KianFung3000) — Minimalist Profile Header">
   <defs>
-    <!-- Deep Obsidian-Navy Base Gradient -->
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070B14"/>
-      <stop offset="52%" stop-color="#0D1326"/>
-      <stop offset="100%" stop-color="#140C28"/>
+    <!-- Ultra-subtle matte obsidian surface gradient -->
+    <linearGradient id="surface" x1="0" y1="0" x2="900" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="65%" stop-color="#111620"/>
+      <stop offset="100%" stop-color="#0F141C"/>
     </linearGradient>
 
-    <!-- Neon Cyan -> Violet Accent Line -->
-    <linearGradient id="neonLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#00F0FF"/>
-      <stop offset="58%" stop-color="#8B5CF6"/>
-      <stop offset="85%" stop-color="#D946EF"/>
-      <stop offset="100%" stop-color="#D946EF" stop-opacity="0"/>
-    </linearGradient>
-
-    <!-- Title Gradient -->
-    <linearGradient id="titleGrad" x1="64" y1="78" x2="430" y2="145" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="55%" stop-color="#CCFBF1"/>
-      <stop offset="100%" stop-color="#67E8F9"/>
-    </linearGradient>
-
-    <!-- Border Stroke -->
-    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.60"/>
-    </linearGradient>
-
-    <!-- Ambient Glow Orbs -->
-    <radialGradient id="cyanGlow" cx="0.18" cy="0.22" r="0.55">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.24"/>
-      <stop offset="60%" stop-color="#00F0FF" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    <!-- Restrained soft ice ambient whisper on right -->
+    <radialGradient id="iceWhisper" cx="0.88" cy="0.50" r="0.36">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#67E8F9" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="violetGlow" cx="0.84" cy="0.72" r="0.55">
-      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.30"/>
-      <stop offset="55%" stop-color="#7C3AED" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- Subtle Cyber Grid Pattern -->
-    <pattern id="cyberGrid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#38BDF8" stroke-opacity="0.065" stroke-width="1"/>
-    </pattern>
-
-    <!-- Glow Filter -->
-    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <clipPath id="cardClip">
-      <rect x="1" y="1" width="898" height="228" rx="18"/>
+    <clipPath id="clip">
+      <rect x="0.75" y="0.75" width="898.5" height="166.5" rx="14"/>
     </clipPath>
   </defs>
 
   <style>
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.95; }
       50% { opacity: 0.35; }
     }
-    @keyframes blinkCursor {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
-    @keyframes floatNode {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-5px); }
-    }
-    .dot-pulse { animation: pulseDot 2.2s ease-in-out infinite; }
-    .cursor-blink { animation: blinkCursor 1.1s steps(1) infinite; }
-    .hud-float { animation: floatNode 5s ease-in-out infinite; }
+    .pulse { animation: breathe 3s ease-in-out infinite; }
   </style>
 
-  <!-- Main Card Container -->
-  <g clip-path="url(#cardClip)">
-    <rect x="0" y="0" width="900" height="230" fill="url(#bgGrad)"/>
-    <rect x="0" y="0" width="900" height="230" fill="url(#cyberGrid)"/>
-    <rect x="0" y="0" width="900" height="230" fill="url(#cyanGlow)"/>
-    <rect x="0" y="0" width="900" height="230" fill="url(#violetGlow)"/>
+  <g clip-path="url(#clip)">
+    <rect width="900" height="168" fill="url(#surface)"/>
+    <rect width="900" height="168" fill="url(#iceWhisper)"/>
 
-    <!-- Top & Bottom Neon Horizon Bars -->
-    <rect x="0" y="0" width="900" height="3" fill="url(#neonLine)"/>
-    <rect x="0" y="227" width="900" height="3" fill="url(#neonLine)"/>
+    <!-- Crisp subtle top hairline accent (left-aligned minimal bar) -->
+    <rect x="48" y="34" width="28" height="2.5" rx="1.25" fill="#67E8F9"/>
 
-    <!-- Decorative Right-Side Geometric Cyber HUD -->
-    <g class="hud-float" opacity="0.92">
-      <!-- Outer Hexagon Wireframe -->
-      <polygon points="755,44 824,84 824,162 755,202 686,162 686,84" fill="#0B1222" fill-opacity="0.55" stroke="url(#borderGrad)" stroke-width="1.6"/>
-      <polygon points="755,60 810,92 810,154 755,186 700,154 700,92" fill="none" stroke="#00F0FF" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="6 4"/>
+    <!-- Minimal Name + Understated Handle -->
+    <text x="48" y="88" fill="#F8FAFC" font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Augustine</text>
+    <text x="242" y="85" fill="#6E7681" font-family="Consolas, 'JetBrains Mono', 'SF Mono', monospace" font-size="16" font-weight="500">/ KianFung3000</text>
 
-      <!-- Inner Code Emblem </> -->
-      <g filter="url(#softGlow)">
-        <path d="M 738 106 L 722 123 L 738 140" stroke="#00F0FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-        <path d="M 772 106 L 788 123 L 772 140" stroke="#C084FC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-        <path d="M 761 101 L 749 145" stroke="#E2E8F0" stroke-width="3.2" stroke-linecap="round"/>
-      </g>
-
-      <!-- Circuit Nodes -->
-      <line x1="636" y1="84" x2="686" y2="84" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.2"/>
-      <circle cx="636" cy="84" r="3" fill="#00F0FF"/>
-      <line x1="654" y1="162" x2="686" y2="162" stroke="#A855F7" stroke-opacity="0.4" stroke-width="1.2"/>
-      <circle cx="654" cy="162" r="3" fill="#A855F7"/>
-      <circle cx="824" cy="84" r="2.8" fill="#C084FC"/>
-      <circle cx="824" cy="162" r="2.8" fill="#00F0FF"/>
-    </g>
-
-    <!-- Corner HUD Brackets -->
-    <path d="M 22 36 L 22 22 L 36 22" stroke="#00F0FF" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
-    <path d="M 864 22 L 878 22 L 878 36" stroke="#A855F7" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
-    <path d="M 22 194 L 22 208 L 36 208" stroke="#A855F7" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
-    <path d="M 864 208 L 878 208 L 878 194" stroke="#00F0FF" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
-
-    <!-- Status Pill -->
-    <g transform="translate(56, 38)">
-      <rect x="0" y="0" width="272" height="26" rx="13" fill="#00F0FF" fill-opacity="0.09" stroke="#00F0FF" stroke-opacity="0.38" stroke-width="1"/>
-      <circle cx="16" cy="13" r="4" fill="#22D3EE" class="dot-pulse"/>
-      <text x="29" y="17" fill="#67E8F9" font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6">SYSTEM ONLINE &#8226; KIANFUNG3000</text>
-    </g>
-
-    <!-- Main Name -->
-    <text x="56" y="122" fill="url(#titleGrad)" font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Augustine</text>
-
-    <!-- Handle Tag next to Name -->
-    <text x="308" y="118" fill="#A855F7" font-family="Consolas, 'JetBrains Mono', 'Fira Code', monospace" font-size="18" font-weight="600" opacity="0.92">@KianFung3000</text>
-
-    <!-- Subtitle -->
-    <text x="56" y="156" fill="#CBD5E1" font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16.5" font-weight="500" letter-spacing="0.2">
-      Android &amp; Kotlin Developer  <tspan fill="#00F0FF">&#8226;</tspan>  Python  <tspan fill="#A855F7">&#8226;</tspan>  C# &amp; Unity Game Modding
+    <!-- Clean Single-Line Tagline -->
+    <circle cx="53" cy="121" r="3.5" fill="#67E8F9" class="pulse"/>
+    <text x="68" y="126" fill="#94A3B8" font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="400" letter-spacing="0.15">
+      C# / Unity Gameplay Mods  &#183;  Android &amp; Kotlin  &#183;  Python
     </text>
 
-    <!-- Terminal Command Line -->
-    <g transform="translate(56, 176)">
-      <rect x="0" y="0" width="462" height="28" rx="7" fill="#050811" fill-opacity="0.72" stroke="#1E293B" stroke-width="1"/>
-      <text x="14" y="18.5" font-family="Consolas, 'JetBrains Mono', 'Fira Code', monospace" font-size="12.5" fill="#94A3B8">
-        <tspan fill="#00F0FF" font-weight="700">$</tspan> build --mobile kotlin --scripts python --mods unity-csharp
-      </text>
-      <rect x="434" y="8" width="7" height="13" rx="1.5" fill="#00F0FF" class="cursor-blink"/>
+    <!-- Minimalist Monochrome Pixel Micro-Grid Motif on Right (echoes pixel cat subtly!) -->
+    <g transform="translate(744, 44)" shape-rendering="crispEdges">
+      <rect x="0"  y="20" width="14" height="14" rx="2" fill="#1C2331"/>
+      <rect x="20" y="0"  width="14" height="14" rx="2" fill="#1C2331"/>
+      <rect x="20" y="20" width="14" height="14" rx="2" fill="#2D3748"/>
+      <rect x="20" y="40" width="14" height="14" rx="2" fill="#1C2331"/>
+      <rect x="40" y="20" width="14" height="14" rx="2" fill="#475569"/>
+      <rect x="40" y="40" width="14" height="14" rx="2" fill="#2D3748"/>
+      <rect x="40" y="60" width="14" height="14" rx="2" fill="#1C2331"/>
+      <rect x="60" y="0"  width="14" height="14" rx="2" fill="#2D3748"/>
+      <rect x="60" y="20" width="14" height="14" rx="2" fill="#67E8F9"/>
+      <rect x="60" y="40" width="14" height="14" rx="2" fill="#E2E8F0"/>
+      <rect x="80" y="20" width="14" height="14" rx="2" fill="#2D3748"/>
+      <rect x="80" y="40" width="14" height="14" rx="2" fill="#1C2331"/>
+      <rect x="80" y="60" width="14" height="14" rx="2" fill="#475569"/>
     </g>
   </g>
 
-  <!-- Crisp Outer Neon Border -->
-  <rect x="1" y="1" width="898" height="228" rx="18" stroke="url(#borderGrad)" stroke-width="1.5" fill="none"/>
+  <!-- Crisp Ultra-Clean 1px Hairline Border -->
+  <rect x="0.75" y="0.75" width="898.5" height="166.5" rx="14" stroke="#21262D" stroke-width="1.5" fill="none"/>
 </svg>
