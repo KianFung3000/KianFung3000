@@ -19,18 +19,18 @@
 
 <br />
 
-### Featured Projects
+### Featured Projects — [R.E.P.O. Host-Only Mod Suite](https://github.com/KianFung3000/REPO-Mods)
 
-Host-only **R.E.P.O.** co-op mods built in C# / Unity — designed to work seamlessly with vanilla teammates.
+Host-only **R.E.P.O.** co-op mods built in C# / Unity — designed to work seamlessly with vanilla teammates, all organized in **[REPO-Mods](https://github.com/KianFung3000/REPO-Mods)**.
 
 | Mod | Summary |
 | :--- | :--- |
-| **[REPO-WeaponGrind](https://github.com/KianFung3000/REPO-WeaponGrind)** | Weapon XP & leveling with 20 roguelike evolutions, Lv.10 Ascended dual evolutions, Co-op Synergy & F7 HUD |
-| **[REPO-RoundChaos](https://github.com/KianFung3000/REPO-RoundChaos)** | Triple-slot Chaos Events (12), World Modifiers (8) & Final Extraction Panic (5) with Taxman TV announcer & F8 HUD |
-| **[REPO-SquadBoard](https://github.com/KianFung3000/REPO-SquadBoard)** | Squad scoreboard, KDA & revive tracker, co-op shame badges, rivalry streaks & HTML Yearly Recap |
-| **[REPO-PrankLoot](https://github.com/KianFung3000/REPO-PrankLoot)** | Secretly arms 1–2 break-protected prank valuables every level (Ambush Bonk, Lead Brick, Beyblade Spin & more) |
-| **[REPO-ShrinkCart](https://github.com/KianFung3000/REPO-ShrinkCart)** | Null-safe cart item shrinker that smoothly scales valuables & gear inside carts with zero NRE lag |
-| **[REPO-SoloSecondWind](https://github.com/KianFung3000/REPO-SoloSecondWind)** | Standalone solo auto-revive countdown with invincibility; automatically disables when friends join |
+| **[WeaponGrind](https://github.com/KianFung3000/REPO-Mods/tree/main/mods/WeaponGrind)** | Weapon XP & leveling with 20 roguelike evolutions, Lv.10 Ascended dual evolutions, Co-op Synergy & F7 HUD |
+| **[RoundChaos](https://github.com/KianFung3000/REPO-Mods/tree/main/mods/RoundChaos)** | Triple-slot Chaos Events (12), World Modifiers (8) & Final Extraction Panic (5) with Taxman TV announcer & F8 HUD |
+| **[PrankLoot](https://github.com/KianFung3000/REPO-Mods/tree/main/mods/PrankLoot)** | Secretly arms 1–2 break-protected prank valuables every level (Ambush Bonk, Lead Brick, Runaway Hopper, Beyblade Spin, Delayed Ambush & 10 HP Armed Valuable) |
+| **[SquadBoard](https://github.com/KianFung3000/REPO-Mods/tree/main/mods/SquadBoard)** | Squad scoreboard, KDA & revive tracker, co-op shame badges, rivalry streaks & HTML Yearly Recap |
+| **[ShrinkCart](https://github.com/KianFung3000/REPO-Mods/tree/main/mods/ShrinkCart)** | Null-safe cart item shrinker (`0.35×` scale, silent collision protection) + host-only `CartSprintSync` |
+| **[SoloSecondWind](https://github.com/KianFung3000/REPO-Mods/tree/main/mods/SoloSecondWind)** | Standalone solo auto-revive countdown with invincibility; automatically disables when friends join |
 
 <br />
 
