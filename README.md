@@ -9,12 +9,36 @@
 <br />
 
 <div align="center">
-  <img src="https://img.shields.io/badge/C%23-161B22?style=flat-square&logo=dotnet&logoColor=E2E8F0" alt="C#" />
-  <img src="https://img.shields.io/badge/Unity-161B22?style=flat-square&logo=unity&logoColor=E2E8F0" alt="Unity" />
-  <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=E2E8F0" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=E2E8F0" alt="Android" />
-  <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=E2E8F0" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=E2E8F0" alt="Git" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/C%23-161B22?style=flat-square&logo=dotnet&logoColor=E2E8F0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/C%23-F1F5F9?style=flat-square&logo=dotnet&logoColor=0F172A" />
+    <img src="https://img.shields.io/badge/C%23-161B22?style=flat-square&logo=dotnet&logoColor=E2E8F0" alt="C#" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Unity-161B22?style=flat-square&logo=unity&logoColor=E2E8F0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Unity-F1F5F9?style=flat-square&logo=unity&logoColor=0F172A" />
+    <img src="https://img.shields.io/badge/Unity-161B22?style=flat-square&logo=unity&logoColor=E2E8F0" alt="Unity" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=E2E8F0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Kotlin-F1F5F9?style=flat-square&logo=kotlin&logoColor=0F172A" />
+    <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=E2E8F0" alt="Kotlin" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=E2E8F0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Android-F1F5F9?style=flat-square&logo=android&logoColor=0F172A" />
+    <img src="https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=E2E8F0" alt="Android" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=E2E8F0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-F1F5F9?style=flat-square&logo=python&logoColor=0F172A" />
+    <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=E2E8F0" alt="Python" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=E2E8F0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Git-F1F5F9?style=flat-square&logo=git&logoColor=0F172A" />
+    <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=E2E8F0" alt="Git" />
+  </picture>
 </div>
 
 <br />
