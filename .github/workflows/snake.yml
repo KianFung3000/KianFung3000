@@ -2,8 +2,8 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    # Runs every day at 00:00 UTC (08:00 UTC+8)
-    - cron: "0 0 * * *"
+    # Runs every 6 hours at an off-peak minute to avoid midnight UTC queue delays
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     branches:
