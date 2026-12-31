@@ -20,6 +20,16 @@
     <img src="https://img.shields.io/badge/Unity-161B22?style=flat-square&logo=unity&logoColor=E2E8F0" alt="Unity" />
   </picture>
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Godot-161B22?style=flat-square&logo=godotengine&logoColor=E2E8F0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Godot-F1F5F9?style=flat-square&logo=godotengine&logoColor=0F172A" />
+    <img src="https://img.shields.io/badge/Godot-161B22?style=flat-square&logo=godotengine&logoColor=E2E8F0" alt="Godot" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=E2E8F0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/TypeScript-F1F5F9?style=flat-square&logo=typescript&logoColor=0F172A" />
+    <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=E2E8F0" alt="TypeScript" />
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=E2E8F0" />
     <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Kotlin-F1F5F9?style=flat-square&logo=kotlin&logoColor=0F172A" />
     <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=E2E8F0" alt="Kotlin" />
@@ -33,6 +43,11 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=E2E8F0" />
     <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Python-F1F5F9?style=flat-square&logo=python&logoColor=0F172A" />
     <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=E2E8F0" alt="Python" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Rust-161B22?style=flat-square&logo=rust&logoColor=E2E8F0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Rust-F1F5F9?style=flat-square&logo=rust&logoColor=0F172A" />
+    <img src="https://img.shields.io/badge/Rust-161B22?style=flat-square&logo=rust&logoColor=E2E8F0" alt="Rust" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=E2E8F0" />

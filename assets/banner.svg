@@ -41,7 +41,7 @@
     <!-- Clean Single-Line Tagline -->
     <circle cx="53" cy="121" r="3.5" fill="#67E8F9" class="pulse"/>
     <text x="68" y="126" fill="#94A3B8" font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="400" letter-spacing="0.15">
-      C# / Unity Gameplay Mods  &#183;  Android &amp; Kotlin  &#183;  Python
+      Unity &amp; Godot Dev  &#183;  TypeScript &amp; Kotlin  &#183;  Python &amp; Rust
     </text>
 
     <!-- Minimalist Monochrome Pixel Micro-Grid Motif -->
